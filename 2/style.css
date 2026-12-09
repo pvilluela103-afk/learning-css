@@ -1,6 +1,9 @@
 /* Add CSS Styling */
-.a1 {background-color: salmon;
+.a1 {background-color: salmon; font-size:30px;
 }
-#i1 {font: size 40px; font-family: sans-serif;
-
+#i1 {font-size:40px; font-family: sans-serif; color:blue;
+}
+.a2 {background-color: salmon; font-size: 60px;
+}
+#i2 {background-color: lime; font-size:30px;
 }
